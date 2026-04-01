@@ -1,0 +1,9 @@
+File: test_upload.xlsx
+Extracted at: 2026-04-01T17:01:41.788265
+Total lines: 4
+============================================================
+
+--- Sheet: Sheet1 ---
+Name	Age
+Alice	25
+Bob	30

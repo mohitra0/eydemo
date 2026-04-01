@@ -1,0 +1,375 @@
+URL: https://bidplus.gem.gov.in/all-bids
+Scraped at: 2026-04-01T17:01:41.641808
+Total lines: 370
+============================================================
+
+Login
+Sign Up
+Buyers
+Sellers
+Products
+Services
+Content
+Need Help ?
+FAQs
+Video Guides
+Training Event Calendar
+LMS
+Bid
+Ongoing Bids
+Bid/RA Status
+Login
+Sign Up
+Buyers
+Sellers
+Training
+Forums
+Gallery
+Resources
+|
+Corporate
+About Us
+MoU's
+Statistics
+Contact Us
+Careers
+Right to Information
+Testimonials
+Web Information Manager
+Help
+Support Desk
+1-800-419-3436 / 1-800-102-3436
+English
+Dark Mode
+Font Size
+A-
+A
+A+
+Skip to Main Content
+Need Help ?
+FAQs
+Feedback
+Raise-a Ticket
+Document Help
+Contact Us
+Products
+Services
+Content
+Forward Auction
+Ongoing Auctions
+FA Buyer Registration
+FA Buyer Log-in
+Bids
+List of Bids
+Railways Bids
+Login
+Sign Up
+Buyers
+Sellers
+categories
+Products
+Computers
+Desktops
+Laptops
+All in One
+Servers
+Office Machines
+Multifunction Machines
+Printers
+Paper Shredding Machines
+Multimedia Projector (MMP)
+Automobiles
+Cars
+Buses
+Utility Vehicles
+Ambulance
+Office Supplies
+Ball Point Pen
+Gel Pen
+Printer or Photo Copier Paper
+Appliances
+Televisions
+Air Conditioner
+Online UPS
+Furniture
+Revolving Chair
+Office Chairs
+Steel Almirah
+Specialized Vehicles
+Hopper Tipper Dumper
+Tractors
+Softwares
+Operating System
+GIS Software
+Two Wheeler
+Motor Cycle
+Bicycle
+Services
+Browse All Categories
+Browse All Products
+GeM Advantages
+GeM Exclusive
+FAQs
+Contact Us
+Rate a Seller
+New on GeM
+This will lead you to GeM
+website.
+Warning: All unsaved 'data entries' will be lost after language change.
+OK
+Cancel
+Close
+Bid Listing
+Advance Search
+Contains
+Contains
+Exact Search
+It may take up to 15 mins to reflect newly published bids or any modification in bids to show  up in search results.
+Filters
+Reset
+Ongoing Bids/RA
+Bid/RA Status
+By Bid Type:
+All Bid/RAs
+Product Bid/RAs
+Service Bid/RAs
+Bid To RAs
+Product Custom Bid/RAs
+BOQ Bids
+Rate Contract Bids
+Global Tender
+By Bid Value:
+High Value Bids
+By Bid/RA Status:
+Technical Evaluated
+Financial Evaluated
+Bid /RA Awarded
+Bid End Date (From):
+Bid End Date (To):
+Showing 1 - 10 records of 31488 records
+Sort by:
+Bid End Date: Oldest First
+Bid Start Date: Latest First
+Bid Start Date: Oldest First
+Bid End Date: Latest First
+Bid End Date: Oldest First
+Bid No.:
+GEM/2025/B/6726720
+RA NO:
+GEM/2026/R/651990
+View Corrigendum/Representation
+Items:
+Internet Bandwidth and Replica...
+Quantity:
+1
+Department Name And Address:
+Ministry of Home Affairs
+Department of Home
+Start Date:
+31-03-2026 5:00 PM
+End Date:
+01-04-2026 5:03 PM
+Bid No.:
+GEM/2026/B/7172116
+RA NO:
+GEM/2026/R/651989
+View Corrigendum/Representation
+Items:
+Financial Audit Services - Rev...
+Quantity:
+1
+Department Name And Address:
+Industries and Mines Department Gujarat
+Start Date:
+31-03-2026 5:00 PM
+End Date:
+01-04-2026 5:03 PM
+Bid No.:
+GEM/2026/B/7315477
+RA NO:
+GEM/2026/R/651930
+View Corrigendum/Representation
+Items:
+Cloth coated PVC,Thinner,Emery...
+Quantity:
+182
+Department Name And Address:
+Ministry of Defence
+Department of Defence
+Start Date:
+31-03-2026 4:00 PM
+End Date:
+01-04-2026 5:03 PM
+Bid No.:
+GEM/2025/B/6981731
+RA NO:
+GEM/2026/R/651935
+View Corrigendum/Representation
+Items:
+Animal Ration Gram Whole
+Quantity:
+162000
+Department Name And Address:
+Ministry of Home Affairs
+Central Armed Police Forces
+Start Date:
+31-03-2026 4:00 PM
+End Date:
+01-04-2026 5:06 PM
+Bid No.:
+GEM/2026/B/7131862
+RA NO:
+GEM/2026/R/651913
+View Corrigendum/Representation
+Items:
+Digital PCR System
+Quantity:
+1
+Department Name And Address:
+Ministry of Health and Family Welfare
+Department of Health and Family Welfare
+Start Date:
+31-03-2026 4:00 PM
+End Date:
+01-04-2026 5:07 PM
+Bid No.:
+GEM/2025/B/6752570
+RA NO:
+GEM/2026/R/652021
+View Corrigendum/Representation
+Items:
+Custom Bid for Services - Exte...
+Quantity:
+1
+Department Name And Address:
+Ministry of Coal
+NLC TAMIL NADU POWER Limited
+Start Date:
+31-03-2026 5:00 PM
+End Date:
+01-04-2026 5:08 PM
+Bid No.:
+GEM/2025/B/7036853
+RA NO:
+GEM/2026/R/651883
+View Corrigendum/Representation
+Items:
+NOSING LUBRICANT (GRAPHITE OIL...
+Quantity:
+23000
+Department Name And Address:
+Ministry of Defence
+Department of Defence Production
+Start Date:
+31-03-2026 3:00 PM
+End Date:
+01-04-2026 5:08 PM
+Bid No.:
+GEM/2026/B/7309270
+RA NO:
+GEM/2026/R/651961
+View Corrigendum/Representation
+Items:
+THERMAL INSULATING CASTABLE FO...
+Quantity:
+10
+Department Name And Address:
+Ministry of Defence
+Department of Defence Production
+Start Date:
+31-03-2026 5:00 PM
+End Date:
+01-04-2026 5:08 PM
+Bid No.:
+GEM/2026/B/7077926
+RA NO:
+GEM/2026/R/651909
+View Corrigendum/Representation
+Items:
+Interface Control PCB
+Quantity:
+50
+Department Name And Address:
+Ministry of Defence
+Department of Defence Research & Development
+Start Date:
+31-03-2026 4:00 PM
+End Date:
+01-04-2026 5:08 PM
+Bid No.:
+GEM/2025/B/7004498
+RA NO:
+GEM/2026/R/651780
+View Corrigendum/Representation
+Items:
+Custom Bid for Services - Oper...
+Quantity:
+3
+Department Name And Address:
+Ministry of Ports, Shipping and Waterways
+NA
+Start Date:
+31-03-2026 1:00 PM
+End Date:
+01-04-2026 5:09 PM
+Prev
+1
+2
+3
+4
+5
+…
+3148
+3149
+Next
+×
+Corrigendum
+Disclaimer: This corrigendum has been published by the Buyer after due approval of the Competent Authority in Buyer Organization. Buyer organization is solely responsible for the impact of the above clauses on the bidding process, its outcome and consequences thereof including any eccentricity / restriction arising in the bidding process owing to publication of such corrigendum due to modification of technical specification and / or terms and conditions governing the bid. Buyer has been allowed to publish this corrigendum for upfront information of prospective sellers so that bidder can respond to bid with matching catalog and conditions of bid (if modulated due to publication of the corrigendum on the GeM portal). However, it is to be noted that buyer organization is solely responsible for the corrigendum.
+×
+Close
+WEB INFO
+Terms of Use
+Website Policies
+Document Help
+Site Map
+Web Information Manager
+ABOUT
+GeM
+Introduction to GeM
+Statistics
+Right to Information
+Analytics
+New on GeM
+BRAND GeM
+NEWS & EVENTS
+Newsroom
+Gallery
+Notifications
+CCM Schedule
+Forums
+Testimonials
+Resources
+GeM Handbook
+OM’s/Circulars
+Terms and Conditions
+Policies/Manuals
+Miscellaneous
+MoUs
+Training
+LMS
+Training Calendar
+Training Module
+Facilitators
+Download GeM Logo
+Need Help?
+FAQs
+Video Guides
+Raise-a Ticket
+Contact Us
+Careers
+© 2026 GeM All rights reserved
+Site operated and maintained by Managed Service Provider
+Please wait...
+OK
+Cancel
+Close

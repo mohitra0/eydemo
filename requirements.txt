@@ -1,0 +1,8 @@
+azure-functions
+requests
+beautifulsoup4
+lxml
+playwright
+PyPDF2
+pandas
+openpyxl
